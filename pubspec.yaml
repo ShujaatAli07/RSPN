@@ -1,0 +1,37 @@
+name: rspn
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.12.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Backend API (Express + MySQL) - replaces Firebase Auth + Firestore.
+  http: ^1.2.2
+  shared_preferences: ^2.3.2
+
+  # State / navigation helpers
+  provider: ^6.1.2
+
+  # Report export (PDF + Excel)
+  pdf: ^3.11.1
+  excel: ^4.0.6
+  path_provider: ^2.1.4
+  open_file: ^3.3.2
+  intl: ^0.19.0
+  file_picker: ^11.0.3
+  archive: ^3.6.1
+  xml: ^6.6.1
+  printing: ^5.14.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
